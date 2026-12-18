@@ -1,18 +1,36 @@
 {
   "events": {
     "natal": {
+      "bytes": 1719168,
       "file": "natal.png.b64",
+      "message": {
+        "body": [
+          "Neste Natal, eu quis parar um pouquinho no meio da correria só para te dizer: obrigada por confiar em mim e por me deixar fazer parte dos seus dias — nos planos, nas conquistas e até nos dias difíceis.",
+          "Que esta época renove as suas energias, traga paz para a sua casa e tempo de verdade com quem você ama. E que o ano que vem chegue com saúde, boas notícias e muitos motivos para comemorar.",
+          "Estarei aqui, como sempre, para cuidar de você em cada novo começo. Feliz Natal!"
+        ],
+        "signature": "Com carinho, Aurora",
+        "title": "Uma mensagem da Aurora para você"
+      },
       "parts": 3,
-      "version": "2026-sem-oculos",
       "sha256": "68f2ec1f5d687534f30a7046daece75b33a2c1d7c9a701c332e1f2665108ba3d",
-      "bytes": 1719168
+      "version": "2026-sem-oculos"
     },
     "ano-novo": {
+      "bytes": 2443377,
       "file": "ano-novo.png.b64",
+      "message": {
+        "body": [
+          "Um ano novo está chegando — e com ele, páginas em branco esperando pelos seus planos, sonhos e conquistas.",
+          "Obrigada por me deixar caminhar ao seu lado até aqui. Que 2027 traga saúde, paz, prosperidade e muitos motivos para comemorar, um dia de cada vez.",
+          "Estarei aqui para cuidar de você em cada novo começo. Feliz Ano Novo!"
+        ],
+        "signature": "Com carinho, Aurora",
+        "title": "Uma mensagem da Aurora para você"
+      },
       "parts": 5,
-      "version": "2026-1",
       "sha256": "ad4e5887bd13a6b90a3b87efff21bbd5395193c2c1111368f5a0dd4ee974b38c",
-      "bytes": 2443377
+      "version": "2026-1"
     }
   }
 }
