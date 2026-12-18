@@ -1,21 +1,171 @@
 {
-  "events": {
-    "natal": {
-      "bytes": 1719168,
-      "file": "natal.png.b64",
-      "message": {
-        "body": [
-          "Neste Natal, eu quis parar um pouquinho no meio da correria só para te dizer: obrigada por confiar em mim e por me deixar fazer parte dos seus dias — nos planos, nas conquistas e até nos dias difíceis.",
-          "Que esta época renove as suas energias, traga paz para a sua casa e tempo de verdade com quem você ama. E que o ano que vem chegue com saúde, boas notícias e muitos motivos para comemorar.",
-          "Estarei aqui, como sempre, para cuidar de você em cada novo começo. Feliz Natal!"
-        ],
-        "signature": "Com carinho, Aurora",
-        "title": "Uma mensagem da Aurora para você"
+  "avatarLooks": {
+    "ano-novo": {
+      "avatar": "avatar-1797619465842911681-3",
+      "dark": {
+        "idle": {
+          "bytes": 579661,
+          "file": "avatar-natal-dark-idle.mp4.b64",
+          "original": "avatar-1797619465842911681-3-darkmode-idle-attempt-8e7e3be7b0ba.mp4",
+          "parts": 1,
+          "sha256": "297dcd7cdbdb62834ef240e3d4ee30b2d18288d9a6db80840d758069053facb6"
+        },
+        "making": {
+          "bytes": 628416,
+          "file": "avatar-natal-dark-making.mp4.b64",
+          "original": "avatar-1797619465842911681-3-darkmode-making_something-attempt-dd8fd804d835.mp4",
+          "parts": 1,
+          "sha256": "184ed1f8e979fca2ff0bf9c5442c334b14ad42eaa2a03e483ef8e60e1a191fca"
+        },
+        "milestone": {
+          "bytes": 469898,
+          "file": "avatar-natal-dark-milestone.mp4.b64",
+          "original": "avatar-1797619465842911681-3-darkmode-milestone_level_up-attempt-84badffb8950.mp4",
+          "parts": 1,
+          "sha256": "bd0cf92a2c30dd25d18bf0039378b256aeca6ce12daedff489385e4ce537d276"
+        },
+        "waking": {
+          "bytes": 685724,
+          "file": "avatar-natal-dark-waking.mp4.b64",
+          "original": "avatar-1797619465842911681-3-darkmode-waking-attempt-79246ac649f4.mp4",
+          "parts": 1,
+          "sha256": "9f2d6f322fa26cc52c21a5d07d44840abc7690689977179ab425e91f1d0dca67"
+        },
+        "working": {
+          "bytes": 407639,
+          "file": "avatar-natal-dark-working.mp4.b64",
+          "original": "avatar-1797619465842911681-3-darkmode-working-attempt-b9fab275321e.mp4",
+          "parts": 1,
+          "sha256": "6869967ffcf275c002dada1ce508e74259005b9421e9ff1c6fcb2c4e357500c8"
+        }
       },
-      "parts": 3,
-      "sha256": "68f2ec1f5d687534f30a7046daece75b33a2c1d7c9a701c332e1f2665108ba3d",
-      "version": "2026-sem-oculos"
+      "states": {
+        "idle": {
+          "bytes": 578212,
+          "file": "avatar-natal-idle.mp4.b64",
+          "original": "avatar-1797619465842911681-3-attempt-8e7e3be7b0ba.mp4",
+          "parts": 1,
+          "sha256": "a1c57b78b0eb1506f4fb971de49df614c76f81042353bdcdd10653769cff2fc5"
+        },
+        "making": {
+          "bytes": 629331,
+          "file": "avatar-natal-making.mp4.b64",
+          "original": "avatar-1797619465842911681-3-making_something-attempt-dd8fd804d835.mp4",
+          "parts": 1,
+          "sha256": "2194adf288eb27fc095ced1a69dd744ef16a9ec262ee9ee1024f659a4884d08d"
+        },
+        "milestone": {
+          "bytes": 462185,
+          "file": "avatar-natal-milestone.mp4.b64",
+          "original": "avatar-1797619465842911681-3-milestone_level_up-attempt-84badffb8950.mp4",
+          "parts": 1,
+          "sha256": "47d43e37bb50d833fa78247abb881de0fc3c5fdc13b5440fc7a4a901e357c3c6"
+        },
+        "waking": {
+          "bytes": 675152,
+          "file": "avatar-natal-waking.mp4.b64",
+          "original": "avatar-1797619465842911681-3-waking-attempt-79246ac649f4.mp4",
+          "parts": 1,
+          "sha256": "663bd268829d6639642d290cd98d203b44664ce7a164019c1371d57b2b8ea1f2"
+        },
+        "working": {
+          "bytes": 396680,
+          "file": "avatar-natal-working.mp4.b64",
+          "original": "avatar-1797619465842911681-3-working-attempt-b9fab275321e.mp4",
+          "parts": 1,
+          "sha256": "20f37ec1b87550c653074cb7be426e3b8ba3aeec6bd3b10f4033a2e26dbc6343"
+        }
+      },
+      "version": "2026-natal-1",
+      "window": {
+        "from": "12-26",
+        "to": "01-01"
+      }
     },
+    "natal": {
+      "avatar": "avatar-1797619465842911681-3",
+      "dark": {
+        "idle": {
+          "bytes": 579661,
+          "file": "avatar-natal-dark-idle.mp4.b64",
+          "original": "avatar-1797619465842911681-3-darkmode-idle-attempt-8e7e3be7b0ba.mp4",
+          "parts": 1,
+          "sha256": "297dcd7cdbdb62834ef240e3d4ee30b2d18288d9a6db80840d758069053facb6"
+        },
+        "making": {
+          "bytes": 628416,
+          "file": "avatar-natal-dark-making.mp4.b64",
+          "original": "avatar-1797619465842911681-3-darkmode-making_something-attempt-dd8fd804d835.mp4",
+          "parts": 1,
+          "sha256": "184ed1f8e979fca2ff0bf9c5442c334b14ad42eaa2a03e483ef8e60e1a191fca"
+        },
+        "milestone": {
+          "bytes": 469898,
+          "file": "avatar-natal-dark-milestone.mp4.b64",
+          "original": "avatar-1797619465842911681-3-darkmode-milestone_level_up-attempt-84badffb8950.mp4",
+          "parts": 1,
+          "sha256": "bd0cf92a2c30dd25d18bf0039378b256aeca6ce12daedff489385e4ce537d276"
+        },
+        "waking": {
+          "bytes": 685724,
+          "file": "avatar-natal-dark-waking.mp4.b64",
+          "original": "avatar-1797619465842911681-3-darkmode-waking-attempt-79246ac649f4.mp4",
+          "parts": 1,
+          "sha256": "9f2d6f322fa26cc52c21a5d07d44840abc7690689977179ab425e91f1d0dca67"
+        },
+        "working": {
+          "bytes": 407639,
+          "file": "avatar-natal-dark-working.mp4.b64",
+          "original": "avatar-1797619465842911681-3-darkmode-working-attempt-b9fab275321e.mp4",
+          "parts": 1,
+          "sha256": "6869967ffcf275c002dada1ce508e74259005b9421e9ff1c6fcb2c4e357500c8"
+        }
+      },
+      "states": {
+        "idle": {
+          "bytes": 578212,
+          "file": "avatar-natal-idle.mp4.b64",
+          "original": "avatar-1797619465842911681-3-attempt-8e7e3be7b0ba.mp4",
+          "parts": 1,
+          "sha256": "a1c57b78b0eb1506f4fb971de49df614c76f81042353bdcdd10653769cff2fc5"
+        },
+        "making": {
+          "bytes": 629331,
+          "file": "avatar-natal-making.mp4.b64",
+          "original": "avatar-1797619465842911681-3-making_something-attempt-dd8fd804d835.mp4",
+          "parts": 1,
+          "sha256": "2194adf288eb27fc095ced1a69dd744ef16a9ec262ee9ee1024f659a4884d08d"
+        },
+        "milestone": {
+          "bytes": 462185,
+          "file": "avatar-natal-milestone.mp4.b64",
+          "original": "avatar-1797619465842911681-3-milestone_level_up-attempt-84badffb8950.mp4",
+          "parts": 1,
+          "sha256": "47d43e37bb50d833fa78247abb881de0fc3c5fdc13b5440fc7a4a901e357c3c6"
+        },
+        "waking": {
+          "bytes": 675152,
+          "file": "avatar-natal-waking.mp4.b64",
+          "original": "avatar-1797619465842911681-3-waking-attempt-79246ac649f4.mp4",
+          "parts": 1,
+          "sha256": "663bd268829d6639642d290cd98d203b44664ce7a164019c1371d57b2b8ea1f2"
+        },
+        "working": {
+          "bytes": 396680,
+          "file": "avatar-natal-working.mp4.b64",
+          "original": "avatar-1797619465842911681-3-working-attempt-b9fab275321e.mp4",
+          "parts": 1,
+          "sha256": "20f37ec1b87550c653074cb7be426e3b8ba3aeec6bd3b10f4033a2e26dbc6343"
+        }
+      },
+      "version": "2026-natal-1",
+      "window": {
+        "from": "12-18",
+        "to": "12-25"
+      }
+    }
+  },
+  "events": {
     "ano-novo": {
       "bytes": 2443377,
       "file": "ano-novo.png.b64",
@@ -31,6 +181,22 @@
       "parts": 5,
       "sha256": "ad4e5887bd13a6b90a3b87efff21bbd5395193c2c1111368f5a0dd4ee974b38c",
       "version": "2026-1"
+    },
+    "natal": {
+      "bytes": 1719168,
+      "file": "natal.png.b64",
+      "message": {
+        "body": [
+          "Neste Natal, eu quis parar um pouquinho no meio da correria só para te dizer: obrigada por confiar em mim e por me deixar fazer parte dos seus dias — nos planos, nas conquistas e até nos dias difíceis.",
+          "Que esta época renove as suas energias, traga paz para a sua casa e tempo de verdade com quem você ama. E que o ano que vem chegue com saúde, boas notícias e muitos motivos para comemorar.",
+          "Estarei aqui, como sempre, para cuidar de você em cada novo começo. Feliz Natal!"
+        ],
+        "signature": "Com carinho, Aurora",
+        "title": "Uma mensagem da Aurora para você"
+      },
+      "parts": 3,
+      "sha256": "68f2ec1f5d687534f30a7046daece75b33a2c1d7c9a701c332e1f2665108ba3d",
+      "version": "2026-sem-oculos"
     }
   }
 }
