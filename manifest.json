@@ -1,0 +1,18 @@
+{
+  "events": {
+    "natal": {
+      "file": "natal.png.b64",
+      "parts": 3,
+      "version": "2026-sem-oculos",
+      "sha256": "68f2ec1f5d687534f30a7046daece75b33a2c1d7c9a701c332e1f2665108ba3d",
+      "bytes": 1719168
+    },
+    "ano-novo": {
+      "file": "ano-novo.png.b64",
+      "parts": 5,
+      "version": "2026-1",
+      "sha256": "ad4e5887bd13a6b90a3b87efff21bbd5395193c2c1111368f5a0dd4ee974b38c",
+      "bytes": 2443377
+    }
+  }
+}
