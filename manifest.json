@@ -167,7 +167,7 @@
   },
   "events": {
     "ano-novo": {
-      "bytes": 2443377,
+      "bytes": 2076476,
       "file": "ano-novo.png.b64",
       "message": {
         "body": [
@@ -178,9 +178,9 @@
         "signature": "Com carinho, Aurora",
         "title": "Uma mensagem da Aurora para você"
       },
-      "parts": 5,
-      "sha256": "ad4e5887bd13a6b90a3b87efff21bbd5395193c2c1111368f5a0dd4ee974b38c",
-      "version": "2026-1"
+      "parts": 4,
+      "sha256": "17219b7914b3d6ee09a64e4238401a8c6febc17c2aacaf53dd934de73288380e",
+      "version": "2027-sem-botoes-aurora"
     },
     "natal": {
       "bytes": 1719168,
